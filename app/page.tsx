@@ -18,7 +18,7 @@ export default function Home() {
 
           </p>
           <p className="text-sm text-zinc-500 sm:text-base">
-            Last Updated: Jul 29 2026
+            Last Updated: Dec 7 2026
           </p>
 
 
@@ -220,13 +220,7 @@ export default function Home() {
                   <path d="M9 12h6" />
                 </svg>
               </div>
-              <div className="flex w-full flex-col gap-1 px-0 sm:px-2">
-                <h2 className="text-xl font-semibold sm:text-2xl">wonway.xyz</h2>
-                <p className="text-sm text-zinc-600 sm:text-base">
-                  Korean stablecoin merchant payments on eCommerce, built in a
-                  week for Kaia hackathon
-                </p>
-              </div>
+
             </a>
             <a
               href="https://stream.gift"
@@ -315,36 +309,7 @@ export default function Home() {
                 </p>
               </div>
             </a>
-            <a
-              href="https://bobbybot.trade"
-              target="_blank"
-              rel="noreferrer"
-              className="group flex h-max w-full flex-col items-start justify-start gap-3 rounded-2xl border border-transparent bg-white/80 p-3 transition-all duration-200 hover:-translate-y-1 hover:border-zinc-200 hover:bg-zinc-50 hover:shadow-[0_12px_30px_rgba(15,23,42,0.12)] sm:flex-row sm:items-center sm:gap-4 sm:p-4"
-            >
-              <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-xl bg-zinc-100 text-zinc-700 transition-all duration-200 group-hover:scale-105 group-hover:bg-black group-hover:text-white sm:h-20 sm:w-20">
-                <svg
-                  viewBox="0 0 24 24"
-                  aria-hidden="true"
-                  className="h-7 w-7 sm:h-9 sm:w-9"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="1.7"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                >
-                  <circle cx="8" cy="10" r="3" />
-                  <path d="M11 10h6" />
-                  <path d="M17 10v3" />
-                  <path d="M15 13h2" />
-                </svg>
-              </div>
-              <div className="flex w-full flex-col gap-1 px-0 sm:px-2">
-                <h2 className="text-xl font-semibold sm:text-2xl">bobbybot.trade</h2>
-                <p className="text-sm text-zinc-600 sm:text-base">
-                  trade TF2 keys for crypto
-                </p>
-              </div>
-            </a>
+
             <a
               href="https://beta.trxmini.games"
               target="_blank"
